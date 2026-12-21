@@ -1,0 +1,12 @@
+---
+const { etiqueta } = Astro.props;
+const actual = Astro.url.pathname.replace(/\/?$/, '/');
+const paginas = [
+  ['Inicio', '/'],
+  ['Ideas', '/ideas/'],
+  ['Sobre mí', '/sobre-mi/'],
+];
+---
+<nav aria-label={etiqueta} class="nav-links">
+  {paginas.map(([texto, ruta]) => <a href={ruta} aria-current={ruta === actual ? 'page' : undefined}>{texto}</a>)}
+</nav>

@@ -1,0 +1,18 @@
+---
+import Boton from './Boton.astro';
+const { descripcion } = Astro.props;
+---
+<section class="portada" aria-labelledby="titulo">
+  <div class="contenedor portada-grid">
+    <div>
+      <h1 id="titulo">Un toque de <em>color.</em></h1>
+      <p>{descripcion}</p>
+      <Boton href="/ideas/">Explorar las ideas</Boton>
+    </div>
+    <div class="composicion" aria-hidden="true">
+      <span class="muestra muestra-clara"></span>
+      <span class="muestra muestra-fucsia"></span>
+      <span class="muestra muestra-vino"></span>
+    </div>
+  </div>
+</section>

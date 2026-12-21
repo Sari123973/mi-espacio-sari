@@ -1,0 +1,19 @@
+---
+import Boton from './Boton.astro';
+---
+<section class="sobre" aria-labelledby="sobre-titulo">
+  <div class="contenedor sobre-grid">
+    <div class="retrato">
+      <img src="/images/sobre-mi.jpg" alt="La autora de Mi espacio, con gafas negras, junto a un oso de peluche." width="589" height="1280" />
+    </div>
+    <div>
+      <h1 id="sobre-titulo" class="titulo-interior">Sobre mí</h1>
+      <p>Me gusta experimentar con el color y ver cómo un pequeño detalle puede cambiar lo que transmite una página. En Mi espacio combiné rosa suave con tonos vino, probé distintas formas para los botones y elegí una tipografía que se lea con facilidad. Me inspiré en Benefit Cosmetics para darle al sitio un aire alegre y crear una versión que sintiera propia.</p>
+      <div class="accion-inferior"><Boton href="/ideas/">Volver a las ideas</Boton></div>
+    </div>
+  </div>
+</section>
+<style>
+  .retrato { position: relative; aspect-ratio: 1048 / 589; overflow: hidden; }
+  .retrato img { position:absolute; left:50%; top:50%; width:56.2%; max-width:none; height:auto; transform:translate(-50%, -50%) rotate(-90deg); }
+</style>
