@@ -1,0 +1,20 @@
+---
+import Marco from '../layouts/Marco.astro';
+import Boton from '../components/Boton.astro';
+const descripcion = 'Tres decisiones visuales que puedes probar en tu próximo proyecto.';
+const ideas = [
+  { titulo: 'Color', texto: 'Rosa pétalo en el fondo, fucsia en las acciones y vino en los titulares.' },
+  { titulo: 'Tipografía', texto: 'DM Sans organiza la lectura desde el titular hasta los detalles de cada tarjeta.' },
+  { titulo: 'Forma', texto: 'Los botones tienen una silueta de cápsula y cambian de color al pasar el puntero.' },
+];
+---
+<Marco titulo="Ideas" descripcion={descripcion}>
+  <section class="contenedor ideas" aria-labelledby="titulo">
+    <h1 id="titulo" class="titulo-interior">Pequeños detalles, grandes ideas.</h1>
+    <p class="entrada">{descripcion}</p>
+    <div class="tarjetas">
+      {ideas.map(({ titulo, texto }) => <article><h2>{titulo}</h2><p>{texto}</p></article>)}
+    </div>
+    <div class="accion-inferior"><Boton href="/sobre-mi/">Conocer a la autora</Boton></div>
+  </section>
+</Marco>

@@ -1,0 +1,10 @@
+---
+import Marco from '../layouts/Marco.astro';
+import Portada from '../components/Portada.astro';
+import Proceso from '../components/Proceso.astro';
+const descripcion = 'Mi espacio para explorar cómo el color, las letras y las formas cambian la personalidad de una página.';
+---
+<Marco titulo="Inicio" descripcion={descripcion}>
+  <Portada descripcion={descripcion} />
+  <Proceso />
+</Marco>
