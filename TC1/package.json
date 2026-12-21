@@ -1,0 +1,7 @@
+{
+  "name": "mi-sitio-rosado",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "astro dev", "build": "astro build", "preview": "astro preview"},
+  "dependencies": {"astro": "^5.18.2", "tailwindcss": "^4.1.17", "@tailwindcss/vite": "^4.1.17"}
+}
