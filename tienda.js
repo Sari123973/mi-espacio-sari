@@ -1,5 +1,12 @@
 const q=s=>document.querySelector(s), cart=[], modal=q('dialog')
+function restore(){
+ try {const data=JSON.parse(sessionStorage.getItem('sari-cart')||'[]')
+ if(Array.isArray(data))cart.splice(0,cart.length,...data.filter(x=>x&&typeof x.name==='string'&&Number.isFinite(x.price)))}catch{}
+ render()
+}
+window.addEventListener('pageshow',restore)
 function render(){
+ try{sessionStorage.setItem('sari-cart',JSON.stringify(cart))}catch{}
  q('#bag').textContent='Carrito ('+cart.length+')'
  q('#list').replaceChildren()
  cart.forEach(({name,price},i)=>{
